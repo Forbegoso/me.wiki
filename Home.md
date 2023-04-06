@@ -1,0 +1,2 @@
+Welcome to the me wiki!
+Una fábrica determinó que la educación del costo total mensual en dólares viene dado por C= 1,3 q+ 18000, donde q está en unidades. Si el volumen mínimo de producción mensual es de 15000 unidades, determine el precio de venta.
